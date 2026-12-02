@@ -90,17 +90,12 @@ Three distinct QR workflows:
 
 ## 📱 Screenshots
 
-> *Screenshots coming soon — add your device screenshots here*
-
-| Onboarding | Home | Requests | Profile |
-|:---:|:---:|:---:|:---:|
-| ![Onboarding](docs/screenshots/onboarding.png) | ![Home](docs/screenshots/home.png) | ![Requests](docs/screenshots/requests.png) | ![Profile](docs/screenshots/profile.png) |
-
-| Rewards | Donation QR | Reward QR | Request Details |
-|:---:|:---:|:---:|:---:|
-| ![Rewards](docs/screenshots/rewards.png) | ![Donation QR](docs/screenshots/donation_qr.png) | ![Reward QR](docs/screenshots/reward_qr.png) | ![Details](docs/screenshots/request_details.png) |
-
----
+<p align="center">
+  <img src="screenshots/onboarding.png" width="200"/>
+  <img src="screenshots/home.png" width="200"/>
+  <img src="screenshots/requests.png" width="200"/>
+  <img src="screenshots/profile.png" width="200"/>
+</p>
 
 ## 🛠 Tech Stack
 
